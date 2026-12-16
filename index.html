@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【展氏新解】常見的氧化還原產物、半反應寫法與方程式平衡</title>
+  <meta name="description" content="高三化學選修：常見氧化劑與還原劑產物、還原與氧化半反應寫法、酸性環境補 H+ 與 H2O 法則、氧化數法平衡方程式與隨堂測驗。">
+  <meta property="og:title" content="【展氏新解】常見的氧化還原產物、半反應寫法與方程式平衡">
+  <meta property="og:description" content="① 常見氧化還原產物 · ② 還原半反應 · ③ 氧化半反應 · ④ 氧化數法平衡實戰">
+  <style>
+    :root {
+      --bg-board: #142c1f;
+      --board-frame: #3d2314;
+      --card-bg: rgba(255, 255, 255, 0.06);
+      --card-border: rgba(255, 255, 255, 0.16);
+      --text-main: #f1f5f9;
+      --text-sub: #cbd5e1;
+      --chalk-yellow: #fde047;
+      --chalk-cyan: #67e8f9;
+      --chalk-orange: #fdba74;
+      --chalk-green: #86efac;
+      --chalk-red: #f87171;
+      --chalk-pink: #f472b6;
+      --chalk-purple: #c084fc;
+      --highlight-bg: rgba(253, 224, 71, 0.18);
+      --section-box-bg: rgba(0, 0, 0, 0.22);
+      --reaction-bg: rgba(0, 0, 0, 0.35);
+      --diagram-bg: rgba(8, 22, 15, 0.72);
+      --table-th-bg: rgba(255, 255, 255, 0.1);
+      --box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+
+      --ext-card-bg: #131a2e;
+      --ext-card-border: #3b4261;
+      --ext-title: #c084fc;
+      --ext-badge-bg: rgba(192, 132, 252, 0.18);
+      --ext-badge-border: #a855f7;
+      --ext-inner-box: rgba(0, 0, 0, 0.3);
+    }
+
+    body.theme-paper {
+      --bg-board: #ffffff;
+      --board-frame: #94a3b8;
+      --card-bg: #f8fafc;
+      --card-border: #cbd5e1;
+      --text-main: #0f172a;
+      --text-sub: #334155;
+      --chalk-yellow: #92400e;
+      --chalk-cyan: #0284c7;
+      --chalk-orange: #c2410c;
+      --chalk-green: #15803d;
+      --chalk-red: #b91c1c;
+      --chalk-pink: #be185d;
+      --chalk-purple: #7e22ce;
+      --highlight-bg: #fef3c7;
+      --section-box-bg: #f1f5f9;
+      --reaction-bg: #e2e8f0;
+      --diagram-bg: #f1f5f9;
+      --table-th-bg: #e2e8f0;
+      --box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+
+      --ext-card-bg: #f5f3ff;
+      --ext-card-border: #c7d2fe;
+      --ext-title: #4338ca;
+      --ext-badge-bg: #ede9fe;
+      --ext-badge-border: #6366f1;
+      --ext-inner-box: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; overflow-x: hidden; }
+
+    body {
+      background-color: #08100c;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      color: var(--text-main);
+      padding: 8px;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-wrap: pretty;
+    }
+
+    body.theme-paper { background-color: #e2e8f0; }
+
+    .toolbar {
+      width: 100%;
+      max-width: 1680px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding: 10px 16px;
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(8px);
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    body.theme-paper .toolbar {
+      background: #ffffff;
+      border-color: #cbd5e1;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .toolbar-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .brand-tag {
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #ffffff;
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    }
+
+    .toolbar-title { font-weight: 700; font-size: 0.88rem; }
+
+    .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    @media (max-width: 720px) {
+      .toolbar { flex-direction: column; align-items: stretch; }
+      .btn-group { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    }
+
+    .btn {
+      padding: 7px 14px;
+      font-size: 0.86rem;
+      border: 1px solid var(--card-border);
+      background: var(--card-bg);
+      color: var(--text-main);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn:hover { filter: brightness(1.15); transform: translateY(-1px); }
+    .btn-primary { background: #2563eb !important; color: #ffffff !important; border-color: #3b82f6 !important; }
+
+    .board-container {
+      width: 100%;
+      max-width: 1680px;
+      background-color: var(--bg-board);
+      border: 8px solid var(--board-frame);
+      border-radius: 14px;
+      box-shadow: var(--box-shadow);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 600px) { .board-container { border-width: 5px; padding: 8px; } }
+
+    .board-header {
+      text-align: center;
+      border-bottom: 2px dashed var(--card-border);
+      padding-bottom: 10px;
+    }
+
+    .main-title-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .board-header h1 {
+      font-size: clamp(1.2rem, 3.2vw, 1.6rem);
+      letter-spacing: 1.5px;
+      color: var(--chalk-yellow);
+      font-weight: 900;
+    }
+
+    .badge-pill {
+      font-size: 0.78rem;
+      background: var(--highlight-bg);
+      color: var(--chalk-cyan);
+      padding: 3px 8px;
+      border-radius: 20px;
+      border: 1px solid var(--chalk-cyan);
+      font-weight: 700;
+    }
+
+    /* 4 欄大黑板架構 */
+    .board-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 1280px) { .board-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 680px) { .board-grid { grid-template-columns: 1fr; } }
+
+    .col-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .col-title {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--chalk-yellow);
+      border-bottom: 2px solid var(--chalk-cyan);
+      padding-bottom: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .section-box {
+      background: var(--section-box-bg);
+      border-left: 3px solid var(--chalk-yellow);
+      padding: 8px;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      line-height: 1.55;
+    }
+
+    .sub-head {
+      font-weight: 900;
+      color: #e2e8f0;
+      margin-bottom: 4px;
+      font-size: 0.83rem;
+      letter-spacing: 0.3px;
+    }
+    body.theme-paper .sub-head { color: #1e293b; }
+
+    .reaction-box {
+      background: var(--reaction-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Noto Sans TC", monospace;
+      font-size: 0.75rem;
+      line-height: 1.58;
+      letter-spacing: -0.2px;
+    }
+
+    .tag-ox {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: rgba(253, 186, 116, 0.2);
+      color: var(--chalk-orange);
+      border: 1px solid var(--chalk-orange);
+      font-weight: 800;
+      font-size: 0.72rem;
+    }
+
+    .tag-red {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: rgba(244, 114, 182, 0.2);
+      color: var(--chalk-pink);
+      border: 1px solid var(--chalk-pink);
+      font-weight: 800;
+      font-size: 0.72rem;
+    }
+
+    .tag-dual {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: rgba(103, 232, 249, 0.2);
+      color: var(--chalk-cyan);
+      border: 1px solid var(--chalk-cyan);
+      font-weight: 800;
+      font-size: 0.72rem;
+    }
+
+    .note-pill {
+      display: block;
+      text-align: center;
+      padding: 5px 7px;
+      border-radius: 4px;
+      background: var(--highlight-bg);
+      color: var(--chalk-yellow);
+      font-size: 0.74rem;
+      line-height: 1.48;
+      font-weight: 700;
+      margin-top: auto;
+    }
+
+    .nowrap-fit-line {
+      white-space: nowrap;
+      font-size: clamp(0.58rem, 2.5vw, 0.74rem);
+      line-height: 1.68;
+      letter-spacing: -0.3px;
+    }
+
+    /* 內嵌 SVG 容器 */
+    .diagram-slot {
+      width: 100%;
+      background-color: var(--diagram-bg);
+      border-radius: 8px;
+      padding: 6px;
+      border: 1px solid var(--card-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .diagram-slot svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .svg-axis { stroke: var(--text-sub); stroke-width: 1.8; fill: none; }
+    .svg-text { fill: var(--text-main); font-size: 12px; font-weight: 700; font-family: "Noto Sans TC", sans-serif; }
+    .svg-text-sub { fill: var(--text-sub); font-size: 10px; font-weight: 600; font-family: "Noto Sans TC", sans-serif; }
+    .svg-chem { fill: var(--text-main); font-size: 13px; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Noto Sans TC", monospace; }
+
+    .diagram-caption {
+      font-size: 0.71rem;
+      color: var(--text-sub);
+      margin-top: 4px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* 延伸思維專區響應式排版（2x2 格） */
+    .ext-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .ext-grid { grid-template-columns: 1fr; }
+    }
+
+    /* 迷你表格 */
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.73rem;
+      margin-top: 2px;
+    }
+    .mini-table th, .mini-table td {
+      border: 1px solid var(--card-border);
+      padding: 4px 5px;
+      text-align: center;
+    }
+    .mini-table th {
+      background: var(--table-th-bg);
+      color: var(--chalk-yellow);
+      font-weight: 800;
+    }
+
+    /* 挖空模式樣式 */
+    .cloze { transition: background-color 0.2s ease, color 0.2s ease; cursor: default; }
+    body.cloze-mode .cloze {
+      background: #475569 !important;
+      color: transparent !important;
+      border-radius: 4px;
+      padding: 0 5px;
+      margin: 0 1px;
+      cursor: pointer !important;
+      user-select: none;
+      border: 1px dashed var(--chalk-yellow) !important;
+      display: inline-block;
+      vertical-align: baseline;
+      min-width: 1.5em;
+    }
+    body.cloze-mode.theme-paper .cloze { background: #cbd5e1 !important; border: 1px dashed #475569 !important; }
+    body.cloze-mode .cloze.revealed {
+      background: var(--highlight-bg) !important;
+      color: inherit !important;
+      border: 1.5px solid var(--chalk-green) !important;
+      cursor: pointer !important;
+    }
+
+    /* 測驗 Modal */
+    .quiz-modal {
+      position: fixed; inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(6px);
+      z-index: 9999;
+      display: none;
+      overflow-y: auto;
+      padding: 16px 8px;
+    }
+    .quiz-modal.active { display: flex; justify-content: center; align-items: flex-start; }
+    .quiz-card-container {
+      background: #0f172a; border: 2px solid #334155; border-radius: 12px;
+      width: 100%; max-width: 860px; color: #f8fafc; padding: 16px; margin: auto;
+      display: flex; flex-direction: column; gap: 14px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    }
+    body.theme-paper .quiz-card-container { background: #ffffff; color: #0f172a; border-color: #cbd5e1; }
+    .quiz-header {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 2px solid #475569; padding-bottom: 10px; gap: 8px; flex-wrap: wrap;
+    }
+    .quiz-stats-bar {
+      display: flex; justify-content: space-between;
+      background: rgba(255, 255, 255, 0.06); padding: 6px 12px; border-radius: 8px; font-size: 0.82rem; align-items: center;
+      flex-wrap: wrap; gap: 8px;
+    }
+    body.theme-paper .quiz-stats-bar { background: #f1f5f9; }
+    .question-block {
+      background: rgba(255, 255, 255, 0.03); border: 1px solid #334155; border-radius: 8px;
+      padding: 12px; display: flex; flex-direction: column; gap: 8px;
+    }
+    body.theme-paper .question-block { background: #f8fafc; border-color: #e2e8f0; }
+    .q-badge { font-size: 0.72rem; padding: 2px 6px; border-radius: 4px; background: #3b82f6; color: #fff; width: fit-content; }
+    .option-list { display: flex; flex-direction: column; gap: 6px; }
+    .opt-btn {
+      text-align: left; padding: 8px 12px; border-radius: 6px;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid #475569; color: inherit; cursor: pointer; font-size: 0.85rem;
+      transition: all 0.15s;
+    }
+    body.theme-paper .opt-btn { background: #ffffff; border-color: #cbd5e1; }
+    .opt-btn.correct { background: #14532d !important; border-color: #22c55e !important; color: #86efac !important; font-weight: bold; }
+    body.theme-paper .opt-btn.correct { background: #dcfce7 !important; border-color: #22c55e !important; color: #15803d !important; }
+    .opt-btn.wrong { background: #7f1d1d !important; border-color: #ef4444 !important; color: #fca5a5 !important; font-weight: bold; }
+    body.theme-paper .opt-btn.wrong { background: #fee2e2 !important; border-color: #ef4444 !important; color: #b91c1c !important; }
+    .expl-box {
+      margin-top: 4px; padding: 8px; background: rgba(0, 0, 0, 0.3);
+      border-left: 3px solid #f59e0b; border-radius: 4px; font-size: 0.82rem; display: none; line-height: 1.5;
+    }
+    body.theme-paper .expl-box { background: #f1f5f9; }
+    .expl-box.show { display: block; }
+
+    .footer {
+      text-align: center; padding: 14px 0 6px 0; border-top: 1px dashed var(--card-border);
+      font-size: 0.8rem; color: var(--text-sub); display: flex; flex-direction: column; gap: 4px; align-items: center;
+    }
+    .footer-copyright { font-weight: 800; color: var(--chalk-yellow); letter-spacing: 1px; }
+
+    @media print {
+      .toolbar, .quiz-modal { display: none !important; }
+      body { background: #ffffff !important; padding: 0 !important; }
+      .board-container { border: none !important; box-shadow: none !important; max-width: 100% !important; }
+      @page { size: A4 landscape; margin: 4mm; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 控制工具列 -->
+  <div class="toolbar">
+    <div class="toolbar-title-wrap">
+      <span class="brand-tag">展氏新解</span>
+      <span class="toolbar-title">常見的氧化還原產物、半反應寫法與方程式平衡</span>
+    </div>
+    <div class="btn-group">
+      <button class="btn btn-primary" onclick="openQuiz()">📝 進入隨堂測驗</button>
+      <button class="btn" onclick="toggleTheme()">🎨 切換黑板/紙本模式</button>
+      <button class="btn" onclick="toggleCloze()">✏️ 課堂挖空複習</button>
+      <button class="btn" onclick="window.print()">🖨️ 列印 A4 講義</button>
+    </div>
+  </div>
+
+  <div class="board-container">
+
+    <!-- 頂部黑板標題 -->
+    <div class="board-header">
+      <div class="main-title-wrap">
+        <span class="brand-tag" style="font-size:0.95rem; padding:3px 8px;">展氏新解</span>
+        <h1>常見的氧化還原產物、半反應寫法與方程式平衡</h1>
+        <span class="badge-pill">① 常見氧化還原產物 · ② 還原半反應 · ③ 氧化半反應 · ④ 氧化數法平衡實戰</span>
+      </div>
+    </div>
+
+    <!-- 四大核心欄位（完整對應板書結構 + 內嵌 SVG） -->
+    <div class="board-grid">
+
+      <!-- 欄位一：常見的氧化還原產物 -->
+      <div class="col-card">
+        <div class="col-title">
+          <span>一、常見的氧化還原產物</span>
+          <span style="font-size:0.72rem; opacity:0.85;">先記產物再配平</span>
+        </div>
+
+        <!-- 內嵌 SVG 1：氧化劑與還原劑常見產物對照圖 -->
+        <div class="diagram-slot">
+          <svg viewBox="0 0 320 252" role="img" aria-label="常見氧化劑與還原劑及其對應產物一覽表">
+            <defs>
+              <marker id="arr-p-pnk" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-pink)" />
+              </marker>
+              <marker id="arr-p-org" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-orange)" />
+              </marker>
+            </defs>
+
+            <!-- 氧化劑區標題 -->
+            <rect x="10" y="8" width="66" height="20" rx="4" fill="rgba(244, 114, 182, 0.18)" stroke="var(--chalk-pink)" stroke-width="1.2" />
+            <text x="43" y="22" text-anchor="middle" class="svg-text" style="fill:var(--chalk-pink); font-size:10.5px;">氧化劑</text>
+            <text x="210" y="22" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:10px; font-weight:800;">被還原的氧化劑（產物）</text>
+
+            <!-- I2 -> I- -->
+            <text x="64" y="48" text-anchor="end" class="svg-text-sub" style="font-size:9.5px;">碘分子</text>
+            <text x="98" y="49" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-pink);">I₂</text>
+            <line x1="132" y1="45" x2="178" y2="45" stroke="var(--chalk-pink)" stroke-width="1.4" marker-end="url(#arr-p-pnk)" />
+            <text x="210" y="49" text-anchor="middle" class="svg-chem">I⁻</text>
+
+            <!-- MnO4- -> Mn2+ -->
+            <text x="64" y="76" text-anchor="end" class="svg-text-sub" style="font-size:9.5px;">過錳酸根</text>
+            <text x="100" y="77" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-pink);">MnO₄⁻</text>
+            <line x1="132" y1="73" x2="178" y2="73" stroke="var(--chalk-pink)" stroke-width="1.4" marker-end="url(#arr-p-pnk)" />
+            <text x="210" y="77" text-anchor="middle" class="svg-chem">Mn²⁺</text>
+
+            <!-- Cr2O7 2- -> Cr3+ -->
+            <text x="64" y="104" text-anchor="end" class="svg-text-sub" style="font-size:9.5px;">二鉻酸根</text>
+            <text x="100" y="105" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-pink); font-size:12px;">Cr₂O₇²⁻</text>
+            <line x1="132" y1="101" x2="178" y2="101" stroke="var(--chalk-pink)" stroke-width="1.4" marker-end="url(#arr-p-pnk)" />
+            <text x="210" y="105" text-anchor="middle" class="svg-chem">Cr³⁺</text>
+
+            <line x1="8" y1="120" x2="312" y2="120" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 還原劑區標題 -->
+            <rect x="10" y="130" width="66" height="20" rx="4" fill="rgba(253, 186, 116, 0.18)" stroke="var(--chalk-orange)" stroke-width="1.2" />
+            <text x="43" y="144" text-anchor="middle" class="svg-text" style="fill:var(--chalk-orange); font-size:10.5px;">還原劑</text>
+            <text x="210" y="144" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:10px; font-weight:800;">被氧化的還原劑（產物）</text>
+
+            <!-- Fe2+ -> Fe3+ -->
+            <text x="64" y="170" text-anchor="end" class="svg-text-sub" style="font-size:9.5px;">亞鐵離子</text>
+            <text x="100" y="171" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-orange);">Fe²⁺</text>
+            <line x1="132" y1="167" x2="178" y2="167" stroke="var(--chalk-orange)" stroke-width="1.4" marker-end="url(#arr-p-org)" />
+            <text x="210" y="171" text-anchor="middle" class="svg-chem">Fe³⁺</text>
+
+            <!-- C2O4 2- -> CO2 -->
+            <text x="64" y="198" text-anchor="end" class="svg-text-sub" style="font-size:9.5px;">草酸根</text>
+            <text x="100" y="199" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-orange); font-size:12px;">C₂O₄²⁻</text>
+            <line x1="132" y1="195" x2="178" y2="195" stroke="var(--chalk-orange)" stroke-width="1.4" marker-end="url(#arr-p-org)" />
+            <text x="210" y="199" text-anchor="middle" class="svg-chem">CO₂</text>
+
+            <!-- S2O3 2- -> SO4 2- or S4O6 2- -->
+            <text x="64" y="226" text-anchor="end" class="svg-text-sub" style="font-size:9px;">硫代硫酸根</text>
+            <text x="100" y="227" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-orange); font-size:12px;">S₂O₃²⁻</text>
+            <line x1="132" y1="223" x2="164" y2="223" stroke="var(--chalk-orange)" stroke-width="1.4" marker-end="url(#arr-p-org)" />
+            <text x="238" y="227" text-anchor="middle" class="svg-chem" style="font-size:11.5px; fill:var(--chalk-cyan);">SO₄²⁻ 或 S₄O₆²⁻</text>
+            <text x="242" y="242" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:8.8px;">(四硫磺酸根／連四硫酸根)</text>
+          </svg>
+          <div class="diagram-caption">圖 1：大考必背 6 大反應物與對應產物</div>
+        </div>
+
+        <div class="section-box" style="border-left-color: var(--chalk-cyan);">
+          <div class="sub-head" style="color:var(--chalk-cyan);">特別鎖定：硫代硫酸根（S₂O₃²⁻）</div>
+          <div style="font-size:0.78rem; line-height:1.58;">
+            • 遇較溫和氧化劑（如 <b>I₂</b>）→ 氧化成 <span class="cloze" style="color:var(--chalk-cyan); font-weight:bold;">S₄O₆²⁻</span>（四硫磺酸根，S 平均 +2.5）<br>
+            • 遇強氧化劑（如 <b>MnO₄⁻</b>、Cl₂）→ 徹底氧化成 <span class="cloze" style="color:var(--chalk-orange); font-weight:bold;">SO₄²⁻</span>（硫酸根，S 為 +6）
+          </div>
+        </div>
+
+        <div class="note-pill">
+          📌 展哥提醒：產物記熟，半反應與全反應平衡才不會卡在第一步！
+        </div>
+      </div>
+
+      <!-- 欄位二：還原半反應 -->
+      <div class="col-card">
+        <div class="col-title">
+          <span>二、還原半反應寫法</span>
+          <span style="font-size:0.72rem; opacity:0.85;">氧化劑＋e⁻ → 產物</span>
+        </div>
+
+        <div class="section-box" style="border-left-color: var(--chalk-pink);">
+          <div class="sub-head" style="color:var(--chalk-pink);">通式：氧化劑 ＋ ___ e⁻（得電子） → 產物</div>
+          <div style="font-size:0.76rem; line-height:1.55;">
+            先平衡主角原子數 → 算總氧化數變化決定 <b>e⁻ 數</b> → 缺氧處補 <b>H₂O</b>、另一側補 <b>H⁺</b>！
+          </div>
+        </div>
+
+        <!-- 內嵌 SVG 2：三大還原半反應拆解 -->
+        <div class="diagram-slot">
+          <svg viewBox="0 0 330 198" role="img" aria-label="I2、MnO4-、Cr2O7^2- 三大還原半反應之電子數與補氫補水示意圖">
+            <!-- 1. I2 -->
+            <text x="12" y="25" class="svg-text-sub" style="fill:var(--chalk-yellow);">①</text>
+            <text x="30" y="26" class="svg-chem" style="fill:var(--chalk-pink);">I₂</text>
+            <text x="58" y="26" class="svg-chem">＋</text>
+            <text x="88" y="26" class="svg-chem" style="fill:var(--chalk-cyan);">2e⁻</text>
+            <text x="126" y="26" class="svg-chem">→</text>
+            <text x="158" y="26" class="svg-chem">2I⁻</text>
+            <text x="40" y="41" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">0 × 2</text>
+            <text x="172" y="41" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">-1 × 2</text>
+            <text x="262" y="26" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-green); font-size:9px;">無氧，免補 H⁺/H₂O</text>
+
+            <line x1="8" y1="52" x2="322" y2="52" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 2. MnO4- -->
+            <text x="12" y="78" class="svg-text-sub" style="fill:var(--chalk-yellow);">②</text>
+            <text x="28" y="79" class="svg-chem" style="fill:var(--chalk-pink); font-size:12px;">MnO₄⁻</text>
+            <text x="72" y="79" class="svg-chem">＋</text>
+            <text x="94" y="79" class="svg-chem" style="fill:var(--chalk-cyan); font-size:12px;">5e⁻</text>
+            <text x="122" y="79" class="svg-chem">＋</text>
+            <rect x="138" y="64" width="38" height="20" rx="4" fill="rgba(253, 224, 71, 0.16)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
+            <text x="157" y="78" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-yellow); font-size:11.5px;">8H⁺</text>
+            <text x="186" y="79" class="svg-chem">→</text>
+            <text x="206" y="79" class="svg-chem" style="font-size:12px;">Mn²⁺</text>
+            <text x="242" y="79" class="svg-chem">＋</text>
+            <rect x="258" y="64" width="46" height="20" rx="4" fill="rgba(103, 232, 249, 0.16)" stroke="var(--chalk-cyan)" stroke-width="1.2" />
+            <text x="281" y="78" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-cyan); font-size:11.5px;">4H₂O</text>
+
+            <text x="48" y="96" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:9px;">Mn: +7</text>
+            <text x="222" y="96" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:9px;">Mn: +2</text>
+            <text x="157" y="96" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:8.5px;">(脫 4 個 O)</text>
+
+            <line x1="8" y1="110" x2="322" y2="110" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 3. Cr2O7 2- -->
+            <text x="12" y="138" class="svg-text-sub" style="fill:var(--chalk-yellow);">③</text>
+            <text x="24" y="139" class="svg-chem" style="fill:var(--chalk-pink); font-size:11.5px;">Cr₂O₇²⁻</text>
+            <text x="74" y="139" class="svg-chem" style="font-size:11.5px;">＋</text>
+            <text x="89" y="139" class="svg-chem" style="fill:var(--chalk-cyan); font-size:11.5px;">6e⁻</text>
+            <text x="114" y="139" class="svg-chem" style="font-size:11.5px;">＋</text>
+            <rect x="128" y="124" width="44" height="20" rx="4" fill="rgba(253, 224, 71, 0.16)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
+            <text x="150" y="138" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-yellow); font-size:11px;">14H⁺</text>
+            <text x="178" y="139" class="svg-chem" style="font-size:11.5px;">→</text>
+            <text x="195" y="139" class="svg-chem" style="font-size:11.5px;">2Cr³⁺</text>
+            <text x="236" y="139" class="svg-chem" style="font-size:11.5px;">＋</text>
+            <rect x="252" y="124" width="46" height="20" rx="4" fill="rgba(103, 232, 249, 0.16)" stroke="var(--chalk-cyan)" stroke-width="1.2" />
+            <text x="275" y="138" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-cyan); font-size:11px;">7H₂O</text>
+
+            <text x="48" y="158" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:9px;">+6 × 2</text>
+            <text x="215" y="158" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:9px;">+3 × 2</text>
+            <text x="150" y="158" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:8.5px;">(脫 7 個 O)</text>
+
+            <!-- 底部反應示意：O + 2H+ -> H2O -->
+            <rect x="44" y="170" width="242" height="20" rx="4" fill="rgba(255,255,255,0.05)" stroke="var(--card-border)" />
+            <text x="165" y="184" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-green); font-size:9.5px; font-weight:800;">脫氧本質：每脫 1 個 O 需 2H⁺ → 生成 1 H₂O</text>
+          </svg>
+          <div class="diagram-caption">圖 2：MnO₄⁻（5e⁻）與 Cr₂O₇²⁻（6e⁻）是段考最高頻半反應</div>
+        </div>
+
+        <div class="reaction-box" style="border-left: 3px solid var(--chalk-yellow); font-size:0.74rem; line-height:1.58;">
+          <b>※ 展哥必考提醒：</b><br>
+          <b>MnO₄⁻</b> 及 <b>Cr₂O₇²⁻</b> 反應期間需「<span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">脫氧</span>」，因此需額外提供「<span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">酸性（H⁺）環境</span>」以利正常反應；而 <b>I₂</b> 不含氧，則沒差！
+        </div>
+
+        <div class="note-pill">
+          🔥 速記數字：MnO₄⁻ 配「5e⁻、8H⁺、4H₂O」；Cr₂O₇²⁻ 配「6e⁻、14H⁺、7H₂O」！
+        </div>
+      </div>
+
+      <!-- 欄位三：氧化半反應 -->
+      <div class="col-card">
+        <div class="col-title">
+          <span>三、氧化半反應寫法</span>
+          <span style="font-size:0.72rem; opacity:0.85;">還原劑 → 產物＋e⁻</span>
+        </div>
+
+        <div class="section-box" style="border-left-color: var(--chalk-orange);">
+          <div class="sub-head" style="color:var(--chalk-orange);">通式：還原劑 → 產物 ＋ ___ e⁻（失電子）</div>
+          <div style="font-size:0.76rem; line-height:1.55;">
+            電子寫在<b>右邊（產物側）</b>；特別留意 <b>C₂O₄²⁻</b> 與 <b>S₂O₃²⁻</b> 皆含 2 顆中心原子！
+          </div>
+        </div>
+
+        <!-- 內嵌 SVG 3：氧化半反應與補氧補水法則 -->
+        <div class="diagram-slot">
+          <svg viewBox="0 0 330 202" role="img" aria-label="Fe2+、C2O4^2- 與 S2O3^2- 雙路徑氧化半反應示意圖">
+            <!-- 1. Fe2+ -->
+            <text x="12" y="24" class="svg-text-sub" style="fill:var(--chalk-yellow);">①</text>
+            <text x="30" y="25" class="svg-chem" style="fill:var(--chalk-orange);">1 Fe²⁺</text>
+            <text x="86" y="25" class="svg-chem">→</text>
+            <text x="114" y="25" class="svg-chem">Fe³⁺</text>
+            <text x="156" y="25" class="svg-chem">＋</text>
+            <text x="180" y="25" class="svg-chem" style="fill:var(--chalk-cyan);">1e⁻</text>
+            <text x="52" y="39" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">+2</text>
+            <text x="128" y="39" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">+3</text>
+
+            <line x1="8" y1="48" x2="322" y2="48" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 2. C2O4 2- -->
+            <text x="12" y="72" class="svg-text-sub" style="fill:var(--chalk-yellow);">②</text>
+            <text x="28" y="73" class="svg-chem" style="fill:var(--chalk-orange); font-size:12px;">1 C₂O₄²⁻</text>
+            <text x="98" y="73" class="svg-chem">→</text>
+            <text x="124" y="73" class="svg-chem" style="font-size:12px;">2CO₂</text>
+            <text x="166" y="73" class="svg-chem">＋</text>
+            <text x="188" y="73" class="svg-chem" style="fill:var(--chalk-cyan); font-size:12px;">2e⁻</text>
+            <text x="58" y="88" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">+3 × 2</text>
+            <text x="142" y="88" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">+4 × 2</text>
+            <text x="266" y="73" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-green); font-size:9px;">氧數剛好平衡</text>
+
+            <line x1="8" y1="98" x2="322" y2="98" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 3. S2O3 2- 雙路徑 -->
+            <text x="10" y="114" class="svg-text-sub" style="fill:var(--chalk-cyan); font-weight:800;">③ 硫代硫酸根（S₂O₃²⁻）兩條常考路徑：</text>
+
+            <!-- 路徑 A -->
+            <text x="20" y="136" class="svg-chem" style="fill:var(--chalk-orange); font-size:11.5px;">S₂O₃²⁻</text>
+            <text x="72" y="136" class="svg-chem" style="font-size:11.5px;">→</text>
+            <text x="90" y="136" class="svg-chem" style="fill:var(--chalk-cyan); font-size:11.5px;">½ S₄O₆²⁻</text>
+            <text x="160" y="136" class="svg-chem" style="font-size:11.5px;">＋</text>
+            <text x="180" y="136" class="svg-chem" style="fill:var(--chalk-yellow); font-size:11.5px;">1e⁻</text>
+            <text x="262" y="136" text-anchor="middle" class="svg-text-sub" style="font-size:8.8px;">(S: +2→+2.5)</text>
+
+            <!-- 路徑 B -->
+            <text x="12" y="168" class="svg-chem" style="fill:var(--chalk-orange); font-size:11px;">S₂O₃²⁻</text>
+            <text x="58" y="168" class="svg-chem" style="font-size:11px;">＋</text>
+            <rect x="70" y="154" width="42" height="19" rx="4" fill="rgba(103, 232, 249, 0.16)" stroke="var(--chalk-cyan)" stroke-width="1.2" />
+            <text x="91" y="167" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-cyan); font-size:10.5px;">5H₂O</text>
+            <text x="118" y="168" class="svg-chem" style="font-size:11px;">→</text>
+            <text x="134" y="168" class="svg-chem" style="font-size:11px;">2SO₄²⁻</text>
+            <text x="184" y="168" class="svg-chem" style="font-size:11px;">＋</text>
+            <text x="200" y="168" class="svg-chem" style="fill:var(--chalk-yellow); font-size:11px;">8e⁻</text>
+            <text x="226" y="168" class="svg-chem" style="font-size:11px;">＋</text>
+            <rect x="240" y="154" width="44" height="19" rx="4" fill="rgba(253, 224, 71, 0.16)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
+            <text x="262" y="167" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-yellow); font-size:10.5px;">10H⁺</text>
+
+            <text x="36" y="186" text-anchor="middle" class="svg-text-sub" style="font-size:8.8px;">+2 × 2</text>
+            <text x="158" y="186" text-anchor="middle" class="svg-text-sub" style="font-size:8.8px;">+6 × 2</text>
+            <text x="262" y="186" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:8.5px;">(差 5 個 O)</text>
+          </svg>
+          <div class="diagram-caption">圖 3：S₂O₃²⁻ → 2SO₄²⁻ 每莫耳大失 8e⁻，需在左邊補 5H₂O！</div>
+        </div>
+
+        <div class="reaction-box" style="border-left: 3px solid var(--chalk-green); font-size:0.74rem; line-height:1.58;">
+          <b>※ 平衡半反應式補氧口訣：</b><br>
+          • <b>氧多</b>的那側 → 補 <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">H⁺</span> 來脫氧<br>
+          • <b>氧少</b>的那側 → 補 <span class="cloze" style="color:var(--chalk-cyan); font-weight:bold;">H₂O</span> 來補足氧
+        </div>
+
+        <div class="note-pill">
+          💡 展哥口訣：「氧多補 H⁺、氧少補 H₂O」，左右氧原子一平，氫自動跟著平！
+        </div>
+      </div>
+
+      <!-- 欄位四：請平衡方程式（氧化數 → 決定係數） -->
+      <div class="col-card">
+        <div class="col-title">
+          <span>四、氧化數法平衡實戰</span>
+          <span style="font-size:0.72rem; opacity:0.85;">氧化數 → 決定係數</span>
+        </div>
+
+        <!-- 內嵌 SVG 4：三題實戰平衡流程 -->
+        <div class="diagram-slot">
+          <svg viewBox="0 0 330 226" role="img" aria-label="三題氧化還原方程式利用氧化數升降決定係數之完整配平示意圖">
+            <defs>
+              <marker id="arr-b-cyn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-cyan)" />
+              </marker>
+            </defs>
+
+            <!-- 題 1 -->
+            <text x="10" y="22" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">①</text>
+            <text x="30" y="23" class="svg-chem" style="font-size:12px;"><tspan fill="var(--chalk-yellow)">1</tspan> I₂ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> Fe²⁺ → <tspan fill="var(--chalk-yellow)">2</tspan> Fe³⁺ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> I⁻</text>
+            <text x="30" y="38" class="svg-text-sub" style="font-size:9px; fill:var(--chalk-orange);">(Fe²⁺ → Fe³⁺ + e⁻) × 2</text>
+            <text x="180" y="38" class="svg-text-sub" style="font-size:9px; fill:var(--chalk-pink);">(I₂ + 2e⁻ → 2I⁻) × 1</text>
+
+            <line x1="8" y1="48" x2="322" y2="48" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 題 2 -->
+            <text x="10" y="70" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">②</text>
+            <text x="30" y="71" class="svg-chem" style="font-size:12px;"><tspan fill="var(--chalk-yellow)">1</tspan> I₂ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> S₂O₃²⁻ → <tspan fill="var(--chalk-yellow)">1</tspan> S₄O₆²⁻ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> I⁻</text>
+            <!-- S 連線 -->
+            <path d="M 105 77 L 105 89 L 190 89 L 190 77" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
+            <text x="148" y="87" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 1e⁻ × 2</text>
+            <!-- I 連線 -->
+            <path d="M 46 77 L 46 103 L 245 103 L 245 77" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
+            <text x="148" y="101" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 2e⁻ × 1</text>
+
+            <line x1="8" y1="112" x2="322" y2="112" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 題 3 -->
+            <text x="10" y="134" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">③</text>
+            <text x="28" y="135" class="svg-chem" style="font-size:11.5px;"><tspan fill="var(--chalk-yellow)">8</tspan> MnO₄⁻ ＋ <tspan fill="var(--chalk-yellow)">5</tspan> S₂O₃²⁻ → <tspan fill="var(--chalk-yellow)">10</tspan> SO₄²⁻ ＋ <tspan fill="var(--chalk-yellow)">8</tspan> Mn²⁺</text>
+            <!-- S 連線 -->
+            <path d="M 122 141 L 122 153 L 202 153 L 202 141" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
+            <text x="162" y="151" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 8e⁻ × 5 ＝ 40e⁻</text>
+            <!-- Mn 連線 -->
+            <path d="M 55 141 L 55 168 L 266 168 L 266 141" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
+            <text x="162" y="166" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 5e⁻ × 8 ＝ 40e⁻</text>
+
+            <!-- 完整方程式框 -->
+            <rect x="10" y="178" width="310" height="40" rx="6" fill="rgba(253, 224, 71, 0.12)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
+            <text x="165" y="193" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:9px; font-weight:800;">補齊 H⁺ 與 H₂O 後之完整方程式（左 47 O、右 40 O → 差 7 O）：</text>
+            <text x="165" y="210" text-anchor="middle" class="svg-chem" style="font-size:10.3px;">8MnO₄⁻＋5S₂O₃²⁻＋<tspan fill="var(--chalk-yellow)">14H⁺</tspan> → 10SO₄²⁻＋8Mn²⁺＋<tspan fill="var(--chalk-cyan)">7H₂O</tspan></text>
+          </svg>
+          <div class="diagram-caption">圖 4：先用「得失電子最小公倍數」定主角係數，最後再補 H⁺ 與 H₂O！</div>
+        </div>
+
+        <div class="reaction-box" style="border-left: 3px solid var(--chalk-pink); font-size:0.74rem; line-height:1.58;">
+          <b>計量比秒殺結論（題 ③）：</b><br>
+          當 <b>MnO₄⁻ : S₂O₃²⁻ ＝ <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">8 : 5</span></b> 時，兩反應物剛好完全反應！（得失電子皆為 <b>40e⁻</b>）
+        </div>
+
+        <div class="note-pill">
+          🎯 展哥必殺：只問「反應物莫耳數比」時，算完得失電子最小公倍數就能直接交卷！
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 延伸思維專區 -->
+    <div class="extension-container" style="background: var(--ext-card-bg); border: 2px solid var(--ext-card-border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 12px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-bottom: 2px solid var(--ext-badge-border); padding-bottom: 8px;">
+        <div style="font-size: 1.05rem; font-weight: 900; color: var(--ext-title); display: flex; align-items: center; gap: 8px;">
+          <span>🧠 【展氏新解】延伸思維：雙倍原子陷阱、酸性 vs 鹼性補水法、電荷守恆驗算與滴定計量</span>
+        </div>
+        <span style="font-size: 0.78rem; background: var(--ext-badge-bg); border: 1px solid var(--ext-badge-border); color: var(--ext-title); padding: 2px 8px; border-radius: 20px; font-weight: 800;">係數防呆 · 酸鹼補平 · 電荷驗算 · 滴定應用</span>
+      </div>
+
+      <div class="ext-grid">
+
+        <!-- 區塊 A -->
+        <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+          <div style="font-weight:800; color:var(--chalk-pink); font-size:0.88rem;">
+            📌 A. 寫半反應最常踩的雷：忘記乘以「原子下標」！
+          </div>
+          <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
+            遇到 <b>Cr₂O₇²⁻、I₂、C₂O₄²⁻、S₂O₃²⁻</b> 這種一分子含 2 顆主角原子的物種，計算電子數時一定要乘以 2：
+          </p>
+          <div class="reaction-box" style="padding:6px; margin-top:auto;">
+            <div class="nowrap-fit-line">• <b>Cr₂O₇²⁻ → 2Cr³⁺</b>：(+6 → +3) × <b>2</b> ＝ 得 <b style="color:var(--chalk-pink);">6e⁻</b>（常誤寫 3e⁻！）</div>
+            <div class="nowrap-fit-line">• <b>C₂O₄²⁻ → 2CO₂</b>：(+3 → +4) × <b>2</b> ＝ 失 <b style="color:var(--chalk-orange);">2e⁻</b>（常誤寫 1e⁻！）</div>
+            <div class="nowrap-fit-line">• <b>S₂O₃²⁻ → 2SO₄²⁻</b>：(+2 → +6) × <b>2</b> ＝ 失 <b style="color:var(--chalk-orange);">8e⁻</b>（常誤寫 4e⁻！）</div>
+            <div class="nowrap-fit-line">• <b>2S₂O₃²⁻ → S₄O₆²⁻</b>：每 1 個 S₂O₃²⁻ 失 <b style="color:var(--chalk-cyan);">1e⁻</b>（2 個共失 2e⁻）</div>
+          </div>
+        </div>
+
+        <!-- 區塊 B -->
+        <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+          <div style="font-weight:800; color:var(--chalk-cyan); font-size:0.88rem;">
+            📌 B. 如果題目改成「鹼性環境（OH⁻）」怎麼補？
+          </div>
+          <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
+            不用另外背一套規則！照樣先用「酸性環境」配平，最後一步<b>兩邊同加等量 OH⁻</b> 把 H⁺ 中和成 H₂O 即可：
+          </p>
+          <div class="reaction-box" style="padding:6px; font-size:0.74rem; line-height:1.6; margin-top:auto;">
+            • <b>Step 1（先酸平）</b>：氧多側補 <b>H⁺</b>，氧少側補 <b>H₂O</b>。<br>
+            • <b>Step 2（中和 H⁺）</b>：有幾個 H⁺，兩側就同加幾個 <b>OH⁻</b>（H⁺＋OH⁻ → H₂O）。<br>
+            • <b>Step 3（消去多餘水）</b>：將左右兩側重複的 H₂O 約掉，完成！
+          </div>
+        </div>
+
+        <!-- 區塊 C -->
+        <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+          <div style="font-weight:800; color:var(--chalk-orange); font-size:0.88rem;">
+            📌 C. 配平完怎麼 3 秒驗算？看「電荷守恆」！
+          </div>
+          <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
+            以板書最後一題 <b>8MnO₄⁻ ＋ 5S₂O₃²⁻ ＋ 14H⁺ → 10SO₄²⁻ ＋ 8Mn²⁺ ＋ 7H₂O</b> 為例：
+          </p>
+          <table class="mini-table" style="margin-top:auto;">
+            <thead>
+              <tr>
+                <th>驗算項目</th>
+                <th>反應物（左側）</th>
+                <th>產物（右側）</th>
+                <th>結果</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>氧原子（O）</b></td>
+                <td>8×4 ＋ 5×3 ＝ <b>47</b></td>
+                <td>10×4 ＋ 7×1 ＝ <b>47</b></td>
+                <td style="color:var(--chalk-green); font-weight:800;">✓ 相等</td>
+              </tr>
+              <tr>
+                <td><b>氫原子（H）</b></td>
+                <td>14×1 ＝ <b>14</b></td>
+                <td>7×2 ＝ <b>14</b></td>
+                <td style="color:var(--chalk-green); font-weight:800;">✓ 相等</td>
+              </tr>
+              <tr>
+                <td><b>總電荷（q）</b></td>
+                <td>8(-1)＋5(-2)＋14(+1) ＝ <b style="color:var(--chalk-yellow);">-4</b></td>
+                <td>10(-2)＋8(+2)＋0 ＝ <b style="color:var(--chalk-yellow);">-4</b></td>
+                <td style="color:var(--chalk-green); font-weight:800;">✓ 相等</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 區塊 D -->
+        <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+          <div style="font-weight:800; color:var(--chalk-yellow); font-size:0.88rem;">
+            📌 D. 連結未來章節：氧化還原滴定的核心等式
+          </div>
+          <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
+            板書第四欄算的「得電子總數 ＝ 失電子總數」，其實就是高三下冊<b>氧化還原滴定</b>的唯一計算公式：
+          </p>
+          <div class="reaction-box" style="padding:7px; font-size:0.75rem; line-height:1.65; margin-top:auto; text-align:center;">
+            <b style="color:var(--chalk-pink);">n<sub>氧化劑</sub> × (每莫耳得 e⁻ 數)</b> ＝ <b style="color:var(--chalk-orange);">n<sub>還原劑</sub> × (每莫耳失 e⁻ 數)</b><br>
+            <span style="font-size:0.72rem; color:var(--text-sub);">例：MnO₄⁻（得 5e⁻）滴定 C₂O₄²⁻（失 2e⁻）⇒ n<sub>MnO₄⁻</sub> × 5 ＝ n<sub>C₂O₄²⁻</sub> × 2</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 展哥講解：四步驟 SOP -->
+      <div style="background: var(--ext-inner-box); border: 1.5px solid var(--chalk-yellow); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
+        <div style="font-weight:900; color:var(--chalk-yellow); font-size:0.9rem;">
+          💡 展哥講解：氧化還原方程式平衡「四步驟 SOP」，任何難題一招搞定！
+        </div>
+        <div class="reaction-box" style="padding:7px 8px; font-size:0.76rem; line-height:1.65;">
+          <b>Step 1（標價數、平主角）</b>：找出氧化數改變的氧化劑與還原劑，先讓主角原子左右個數相等。<br>
+          <b>Step 2（算得失、定係數）</b>：算出各自的總得失電子數，取<span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">最小公倍數</span>交叉決定主角係數。<br>
+          <b>Step 3（數氧數、補 H⁺／H₂O）</b>：比較左右總氧原子數——<span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">氧多側補 H⁺、氧少側補 H₂O</span>（每差 1 個 O，補 2H⁺ 與 1H₂O）。<br>
+          <b>Step 4（查電荷、定勝負）</b>：最後核對左右兩側<b>總電荷是否相等</b>，只要電荷平，保證 100% 全對！
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 頁尾版權 -->
+    <div class="footer">
+      <div>展氏新解 · 常見的氧化還原產物、半反應寫法與方程式平衡</div>
+      <div class="footer-copyright">© 展氏新解 版權所有</div>
+      <div style="font-size:0.78rem; opacity:0.85; margin-top:4px;">
+        👀 累計點閱：<span id="pageViews" style="color:var(--chalk-yellow); font-weight:bold;">1</span> 次
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 隨堂測驗 Modal -->
+  <div id="quizModal" class="quiz-modal">
+    <div class="quiz-card-container">
+      <div class="quiz-header">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span class="brand-tag">展氏新解</span>
+          <h2 style="font-size:1.15rem; font-weight:900;">半反應寫法與方程式平衡即時檢測</h2>
+        </div>
+        <button class="btn" style="background:#dc2626; color:#fff; border:none;" onclick="closeQuiz()">✕ 關閉返回講義</button>
+      </div>
+
+      <div class="quiz-stats-bar">
+        <span>已作答：<b id="answeredCount">0</b> / <span id="totalCount">5</span> 題</span>
+        <span>答對率：<b id="accuracyRate" style="color:var(--chalk-yellow);">0%</b></span>
+        <button class="btn" style="padding:2px 8px; font-size:0.75rem;" onclick="resetQuiz()">🔄 全部重置</button>
+      </div>
+
+      <div id="quizList" style="display:flex; flex-direction:column; gap:12px;"></div>
+    </div>
+  </div>
+
+  <script>
+    (function initPageViews() {
+      const STORAGE_KEY = 'zhan_redox_half_reactions_views_v1';
+      const el = document.getElementById('pageViews');
+      if (!el) return;
+      let count = 1;
+      try {
+        const prev = parseInt(localStorage.getItem(STORAGE_KEY), 10);
+        count = Number.isFinite(prev) && prev >= 1 ? prev + 1 : 1;
+        localStorage.setItem(STORAGE_KEY, String(count));
+      } catch (err) {
+        count = 1;
+      }
+      el.textContent = String(count);
+    })();
+
+    const QUESTION_BANK = [
+      {
+        id: 1,
+        level: "還原半反應係數",
+        question: "在酸性水溶液中，二鉻酸根（Cr₂O₇²⁻）被還原成 Cr³⁺ 的平衡半反應式：Cr₂O₇²⁻ ＋ a e⁻ ＋ b H⁺ → 2 Cr³⁺ ＋ c H₂O，則 (a, b, c) 依序為何？",
+        options: [
+          "A. (3, 7, 7)",
+          "B. (6, 7, 7)",
+          "C. (6, 14, 7)",
+          "D. (3, 14, 7)",
+          "E. (5, 8, 4)"
+        ],
+        answer: 2,
+        explanation: "【展氏新解解析】：<br>• Cr 的氧化數由 +6 降為 +3，但 Cr₂O₇²⁻ 含 2 個 Cr，故總得電子數 a ＝ 3 × 2 ＝ <b>6</b>。<br>• 左側多出 7 個 O，需補 <b>14 H⁺</b>（b＝14）來脫氧，並在右側生成 <b>7 H₂O</b>（c＝7）。故選 C。"
+      },
+      {
+        id: 2,
+        level: "反應環境判斷",
+        question: "下列哪一個氧化劑在進行還原反應時，因為反應過程中需要「脫氧」，因此必須額外提供「酸性（H⁺）環境」以利正常反應？",
+        options: [
+          "A. I₂ → I⁻",
+          "B. Fe³⁺ → Fe²⁺",
+          "C. Cu²⁺ → Cu",
+          "D. MnO₄⁻ → Mn²⁺",
+          "E. Cl₂ → Cl⁻"
+        ],
+        answer: 3,
+        explanation: "【展氏新解解析】：<br>• <b>MnO₄⁻</b>（以及 Cr₂O₇²⁻）在還原為 Mn²⁺（或 Cr³⁺）時，必須將原本鍵結的氧原子脫去形成 H₂O，因此需要酸性（H⁺）環境；其餘選項皆不含氧。故選 D。"
+      },
+      {
+        id: 3,
+        level: "氧化半反應：S₂O₃²⁻",
+        question: "在氧化半反應 S₂O₃²⁻ ＋ x H₂O → 2 SO₄²⁻ ＋ y e⁻ ＋ z H⁺ 中，每 1 莫耳 S₂O₃²⁻ 完全氧化成 SO₄²⁻ 時，共失去多少莫耳電子（y 值）？",
+        options: [
+          "A. 1",
+          "B. 2",
+          "C. 4",
+          "D. 6",
+          "E. 8"
+        ],
+        answer: 4,
+        explanation: "【展氏新解解析】：<br>• S₂O₃²⁻ 中 S 的平均氧化數為 +2；SO₄²⁻ 中 S 為 +6。<br>• 每個 S 原子上升 4 價，1 莫耳 S₂O₃²⁻ 含 2 莫耳 S，故共失去 4 × 2 ＝ <b>8 莫耳電子</b>（且 x＝5, z＝10）。故選 E。"
+      },
+      {
+        id: 4,
+        level: "氧化數法求計量比",
+        question: "在酸性溶液中，過錳酸根（MnO₄⁻）與硫代硫酸根（S₂O₃²⁻）反應生成 Mn²⁺ 與 SO₄²⁻。欲使兩反應物剛好完全反應，MnO₄⁻ 與 S₂O₃²⁻ 的莫耳數比應為何？",
+        options: [
+          "A. 1 : 2",
+          "B. 2 : 5",
+          "C. 5 : 8",
+          "D. 8 : 5",
+          "E. 1 : 5"
+        ],
+        answer: 3,
+        explanation: "【展氏新解解析】：<br>• MnO₄⁻ → Mn²⁺ 每莫耳得 <b>5e⁻</b>；S₂O₃²⁻ → 2SO₄²⁻ 每莫耳失 <b>8e⁻</b>。<br>• 由得失電子守恆：n(MnO₄⁻) × 5 ＝ n(S₂O₃²⁻) × 8，故莫耳數比 MnO₄⁻ : S₂O₃²⁻ ＝ <b>8 : 5</b>。故選 D。"
+      },
+      {
+        id: 5,
+        level: "完整方程式平衡",
+        question: "承上題，平衡後的完整離子反應式為：8 MnO₄⁻ ＋ 5 S₂O₃²⁻ ＋ m H⁺ → 10 SO₄²⁻ ＋ 8 Mn²⁺ ＋ n H₂O，則 m 與 n 之值分別為何？",
+        options: [
+          "A. m ＝ 14，n ＝ 7",
+          "B. m ＝ 7，n ＝ 14",
+          "C. m ＝ 10，n ＝ 5",
+          "D. m ＝ 16，n ＝ 8",
+          "E. m ＝ 8，n ＝ 4"
+        ],
+        answer: 0,
+        explanation: "【展氏新解解析】：<br>• 計算氧原子數：左側有 8×4 ＋ 5×3 ＝ 47 個 O；右側（SO₄²⁻）有 10×4 ＝ 40 個 O。<br>• 左側多 7 個 O，故右側補 <b>7 H₂O</b>（n＝7），左側補 <b>14 H⁺</b>（m＝14）。<br>• 驗算電荷：左側 8(-1)+5(-2)+14(+1) ＝ -4；右側 10(-2)+8(+2) ＝ -4，完全平衡！故選 A。"
+      }
+    ];
+
+    const userAnswers = {};
+
+    function renderQuiz() {
+      const container = document.getElementById('quizList');
+      container.innerHTML = '';
+      document.getElementById('totalCount').innerText = QUESTION_BANK.length;
+
+      QUESTION_BANK.forEach((q, idx) => {
+        const qCard = document.createElement('div');
+        qCard.className = 'question-block';
+
+        let optsHtml = q.options.map((opt, optIdx) => `
+          <button class="opt-btn" id="btn_${q.id}_${optIdx}" onclick="selectAnswer(${q.id}, ${optIdx}, ${q.answer})">
+            ${opt}
+          </button>
+        `).join('');
+
+        qCard.innerHTML = `
+          <div>
+            <span class="q-badge">${q.level}</span>
+            <div style="font-weight: 800; font-size: 0.92rem; line-height: 1.5; margin-top: 4px;">第 ${idx + 1} 題：${q.question}</div>
+          </div>
+          <div class="option-list">${optsHtml}</div>
+          <div class="expl-box" id="expl_${q.id}">${q.explanation}</div>
+        `;
+        container.appendChild(qCard);
+      });
+      updateStats();
+    }
+
+    function selectAnswer(qid, selectedIdx, correctIdx) {
+      if (userAnswers[qid] !== undefined) return;
+      userAnswers[qid] = selectedIdx;
+      const q = QUESTION_BANK.find(item => item.id === qid);
+
+      q.options.forEach((_, optIdx) => {
+        const btn = document.getElementById(`btn_${qid}_${optIdx}`);
+        btn.disabled = true;
+        if (optIdx === correctIdx) {
+          btn.classList.add('correct');
+          btn.innerHTML += ' ✓ (正確)';
+        }
+      });
+
+      if (selectedIdx !== correctIdx) {
+        const wrongBtn = document.getElementById(`btn_${qid}_${selectedIdx}`);
+        wrongBtn.classList.add('wrong');
+        wrongBtn.innerHTML += ' ✕ (您的選擇)';
+      }
+
+      document.getElementById(`expl_${qid}`).classList.add('show');
+      updateStats();
+    }
+
+    function updateStats() {
+      const answeredKeys = Object.keys(userAnswers);
+      const answeredCount = answeredKeys.length;
+      document.getElementById('answeredCount').innerText = answeredCount;
+
+      let correctCount = 0;
+      answeredKeys.forEach(qid => {
+        const q = QUESTION_BANK.find(item => item.id == qid);
+        if (userAnswers[qid] === q.answer) {
+          correctCount++;
+        }
+      });
+
+      const accuracy = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
+      document.getElementById('accuracyRate').innerText = accuracy + '%';
+    }
+
+    function resetQuiz() {
+      Object.keys(userAnswers).forEach(key => delete userAnswers[key]);
+      renderQuiz();
+    }
+
+    function openQuiz() {
+      document.getElementById('quizModal').classList.add('active');
+      renderQuiz();
+    }
+
+    function closeQuiz() {
+      document.getElementById('quizModal').classList.remove('active');
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle('theme-paper');
+    }
+
+    function toggleCloze() {
+      document.body.classList.toggle('cloze-mode');
+      document.querySelectorAll('.cloze').forEach(el => el.classList.remove('revealed'));
+    }
+
+    document.addEventListener('click', function(e) {
+      if (!document.body.classList.contains('cloze-mode')) return;
+      const clozeTarget = e.target.closest('.cloze');
+      if (clozeTarget) {
+        e.stopPropagation();
+        clozeTarget.classList.toggle('revealed');
+      }
+    });
+
+    renderQuiz();
+  </script>
+</body>
+</html>
