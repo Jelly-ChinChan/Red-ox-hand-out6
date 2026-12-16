@@ -195,10 +195,10 @@
     .badge-pill {
       font-size: 0.78rem;
       background: var(--highlight-bg);
-      color: var(--chalk-cyan);
+      color: var(--chalk-yellow);
       padding: 3px 8px;
       border-radius: 20px;
-      border: 1px solid var(--chalk-cyan);
+      border: 1px solid var(--chalk-yellow);
       font-weight: 700;
     }
 
@@ -228,7 +228,7 @@
       font-size: 0.94rem;
       font-weight: 800;
       color: var(--chalk-yellow);
-      border-bottom: 2px solid var(--chalk-cyan);
+      border-bottom: 2px solid rgba(253, 224, 71, 0.45);
       padding-bottom: 5px;
       display: flex;
       justify-content: space-between;
@@ -264,39 +264,6 @@
       font-size: 0.75rem;
       line-height: 1.58;
       letter-spacing: -0.2px;
-    }
-
-    .tag-ox {
-      display: inline-block;
-      padding: 0 5px;
-      border-radius: 4px;
-      background: rgba(253, 186, 116, 0.2);
-      color: var(--chalk-orange);
-      border: 1px solid var(--chalk-orange);
-      font-weight: 800;
-      font-size: 0.72rem;
-    }
-
-    .tag-red {
-      display: inline-block;
-      padding: 0 5px;
-      border-radius: 4px;
-      background: rgba(244, 114, 182, 0.2);
-      color: var(--chalk-pink);
-      border: 1px solid var(--chalk-pink);
-      font-weight: 800;
-      font-size: 0.72rem;
-    }
-
-    .tag-dual {
-      display: inline-block;
-      padding: 0 5px;
-      border-radius: 4px;
-      background: rgba(103, 232, 249, 0.2);
-      color: var(--chalk-cyan);
-      border: 1px solid var(--chalk-cyan);
-      font-weight: 800;
-      font-size: 0.72rem;
     }
 
     .note-pill {
@@ -496,7 +463,7 @@
       </div>
     </div>
 
-    <!-- 四大核心欄位（完整對應板書結構 + 內嵌 SVG） -->
+    <!-- 四大核心欄位（完整對應板書結構 + 嚴格語意分色） -->
     <div class="board-grid">
 
       <!-- 欄位一：常見的氧化還原產物 -->
@@ -506,7 +473,7 @@
           <span style="font-size:0.72rem; opacity:0.85;">先記產物再配平</span>
         </div>
 
-        <!-- 內嵌 SVG 1：氧化劑與還原劑常見產物對照圖 -->
+        <!-- 內嵌 SVG 1：氧化劑（粉紅）與還原劑（橘）常見產物對照圖 -->
         <div class="diagram-slot">
           <svg viewBox="0 0 320 252" role="img" aria-label="常見氧化劑與還原劑及其對應產物一覽表">
             <defs>
@@ -564,16 +531,18 @@
             <text x="64" y="226" text-anchor="end" class="svg-text-sub" style="font-size:9px;">硫代硫酸根</text>
             <text x="100" y="227" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-orange); font-size:12px;">S₂O₃²⁻</text>
             <line x1="132" y1="223" x2="164" y2="223" stroke="var(--chalk-orange)" stroke-width="1.4" marker-end="url(#arr-p-org)" />
-            <text x="238" y="227" text-anchor="middle" class="svg-chem" style="font-size:11.5px; fill:var(--chalk-cyan);">SO₄²⁻ 或 S₄O₆²⁻</text>
-            <text x="242" y="242" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:8.8px;">(四硫磺酸根／連四硫酸根)</text>
+            <text x="196" y="227" text-anchor="middle" class="svg-chem" style="font-size:11.5px;">SO₄²⁻</text>
+            <text x="228" y="227" text-anchor="middle" class="svg-text-sub" style="font-size:10px;">或</text>
+            <text x="266" y="227" text-anchor="middle" class="svg-chem" style="font-size:11.5px;">S₄O₆²⁻</text>
+            <text x="266" y="242" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:8.8px;">(四硫磺酸根)</text>
           </svg>
           <div class="diagram-caption">圖 1：大考必背 6 大反應物與對應產物</div>
         </div>
 
-        <div class="section-box" style="border-left-color: var(--chalk-cyan);">
-          <div class="sub-head" style="color:var(--chalk-cyan);">特別鎖定：硫代硫酸根（S₂O₃²⁻）</div>
+        <div class="section-box" style="border-left-color: var(--chalk-orange);">
+          <div class="sub-head" style="color:var(--chalk-orange);">特別鎖定：硫代硫酸根（S₂O₃²⁻）</div>
           <div style="font-size:0.78rem; line-height:1.58;">
-            • 遇較溫和氧化劑（如 <b>I₂</b>）→ 氧化成 <span class="cloze" style="color:var(--chalk-cyan); font-weight:bold;">S₄O₆²⁻</span>（四硫磺酸根，S 平均 +2.5）<br>
+            • 遇較溫和氧化劑（如 <b>I₂</b>）→ 氧化成 <span class="cloze" style="color:var(--chalk-orange); font-weight:bold;">S₄O₆²⁻</span>（四硫磺酸根，S 平均 +2.5）<br>
             • 遇強氧化劑（如 <b>MnO₄⁻</b>、Cl₂）→ 徹底氧化成 <span class="cloze" style="color:var(--chalk-orange); font-weight:bold;">SO₄²⁻</span>（硫酸根，S 為 +6）
           </div>
         </div>
@@ -583,7 +552,7 @@
         </div>
       </div>
 
-      <!-- 欄位二：還原半反應 -->
+      <!-- 欄位二：還原半反應（粉紅=氧化劑、綠=電子、黃=H+、青=H2O） -->
       <div class="col-card">
         <div class="col-title">
           <span>二、還原半反應寫法</span>
@@ -593,7 +562,7 @@
         <div class="section-box" style="border-left-color: var(--chalk-pink);">
           <div class="sub-head" style="color:var(--chalk-pink);">通式：氧化劑 ＋ ___ e⁻（得電子） → 產物</div>
           <div style="font-size:0.76rem; line-height:1.55;">
-            先平衡主角原子數 → 算總氧化數變化決定 <b>e⁻ 數</b> → 缺氧處補 <b>H₂O</b>、另一側補 <b>H⁺</b>！
+            先平衡主角原子數 → 算總氧化數變化決定 <b style="color:var(--chalk-green);">e⁻ 數</b> → 缺氧處補 <b style="color:var(--chalk-cyan);">H₂O</b>、另一側補 <b style="color:var(--chalk-yellow);">H⁺</b>！
           </div>
         </div>
 
@@ -604,12 +573,12 @@
             <text x="12" y="25" class="svg-text-sub" style="fill:var(--chalk-yellow);">①</text>
             <text x="30" y="26" class="svg-chem" style="fill:var(--chalk-pink);">I₂</text>
             <text x="58" y="26" class="svg-chem">＋</text>
-            <text x="88" y="26" class="svg-chem" style="fill:var(--chalk-cyan);">2e⁻</text>
+            <text x="88" y="26" class="svg-chem" style="fill:var(--chalk-green);">2e⁻</text>
             <text x="126" y="26" class="svg-chem">→</text>
             <text x="158" y="26" class="svg-chem">2I⁻</text>
             <text x="40" y="41" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">0 × 2</text>
             <text x="172" y="41" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">-1 × 2</text>
-            <text x="262" y="26" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-green); font-size:9px;">無氧，免補 H⁺/H₂O</text>
+            <text x="262" y="26" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">無氧，免補 H⁺/H₂O</text>
 
             <line x1="8" y1="52" x2="322" y2="52" stroke="var(--card-border)" stroke-dasharray="3 3" />
 
@@ -617,7 +586,7 @@
             <text x="12" y="78" class="svg-text-sub" style="fill:var(--chalk-yellow);">②</text>
             <text x="28" y="79" class="svg-chem" style="fill:var(--chalk-pink); font-size:12px;">MnO₄⁻</text>
             <text x="72" y="79" class="svg-chem">＋</text>
-            <text x="94" y="79" class="svg-chem" style="fill:var(--chalk-cyan); font-size:12px;">5e⁻</text>
+            <text x="94" y="79" class="svg-chem" style="fill:var(--chalk-green); font-size:12px;">5e⁻</text>
             <text x="122" y="79" class="svg-chem">＋</text>
             <rect x="138" y="64" width="38" height="20" rx="4" fill="rgba(253, 224, 71, 0.16)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
             <text x="157" y="78" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-yellow); font-size:11.5px;">8H⁺</text>
@@ -637,7 +606,7 @@
             <text x="12" y="138" class="svg-text-sub" style="fill:var(--chalk-yellow);">③</text>
             <text x="24" y="139" class="svg-chem" style="fill:var(--chalk-pink); font-size:11.5px;">Cr₂O₇²⁻</text>
             <text x="74" y="139" class="svg-chem" style="font-size:11.5px;">＋</text>
-            <text x="89" y="139" class="svg-chem" style="fill:var(--chalk-cyan); font-size:11.5px;">6e⁻</text>
+            <text x="89" y="139" class="svg-chem" style="fill:var(--chalk-green); font-size:11.5px;">6e⁻</text>
             <text x="114" y="139" class="svg-chem" style="font-size:11.5px;">＋</text>
             <rect x="128" y="124" width="44" height="20" rx="4" fill="rgba(253, 224, 71, 0.16)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
             <text x="150" y="138" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-yellow); font-size:11px;">14H⁺</text>
@@ -653,7 +622,7 @@
 
             <!-- 底部反應示意：O + 2H+ -> H2O -->
             <rect x="44" y="170" width="242" height="20" rx="4" fill="rgba(255,255,255,0.05)" stroke="var(--card-border)" />
-            <text x="165" y="184" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-green); font-size:9.5px; font-weight:800;">脫氧本質：每脫 1 個 O 需 2H⁺ → 生成 1 H₂O</text>
+            <text x="165" y="184" text-anchor="middle" class="svg-text-sub" style="font-size:9.5px; font-weight:800;">脫氧本質：每脫 1 個 O 需 <tspan fill="var(--chalk-yellow)">2H⁺</tspan> → 生成 <tspan fill="var(--chalk-cyan)">1 H₂O</tspan></text>
           </svg>
           <div class="diagram-caption">圖 2：MnO₄⁻（5e⁻）與 Cr₂O₇²⁻（6e⁻）是段考最高頻半反應</div>
         </div>
@@ -663,12 +632,19 @@
           <b>MnO₄⁻</b> 及 <b>Cr₂O₇²⁻</b> 反應期間需「<span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">脫氧</span>」，因此需額外提供「<span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">酸性（H⁺）環境</span>」以利正常反應；而 <b>I₂</b> 不含氧，則沒差！
         </div>
 
-        <div class="note-pill">
-          🔥 速記數字：MnO₄⁻ 配「5e⁻、8H⁺、4H₂O」；Cr₂O₇²⁻ 配「6e⁻、14H⁺、7H₂O」！
+        <div class="note-pill" style="text-align:left; line-height:1.65;">
+          <div>🔥 速記數字：MnO₄⁻ 配「5e⁻、8H⁺、4H₂O」；Cr₂O₇²⁻ 配「6e⁻、14H⁺、7H₂O」！</div>
+          <div style="margin-top:6px; padding-top:6px; border-top:1px dashed var(--card-border);">
+            🔥 除了 MnO₄⁻ 及 Cr₂O₇²⁻，還有一個氧化劑 <b>H₂O₂</b> 反應時也是需要脫氧的：
+            <div style="text-align:center; margin:6px 0; font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans TC', monospace; font-size:0.82rem; font-weight:800; color:var(--text-main); white-space:nowrap;">
+              <span style="color:var(--chalk-pink);">H₂O₂</span> ＋ <span style="color:var(--chalk-green);">2e⁻</span> ＋ <span style="display:inline-block; padding:0 5px; border-radius:4px; background:rgba(253, 224, 71, 0.16); border:1.2px solid var(--chalk-yellow); color:var(--chalk-yellow);">2H⁺</span> → <span style="display:inline-block; padding:0 5px; border-radius:4px; background:rgba(103, 232, 249, 0.16); border:1.2px solid var(--chalk-cyan); color:var(--chalk-cyan);">2H₂O</span>
+            </div>
+            因此 H₂O₂ 的氧化劑活性（氧化力）隨著 <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">pH 下降</span> 而增強。
+          </div>
         </div>
       </div>
 
-      <!-- 欄位三：氧化半反應 -->
+      <!-- 欄位三：氧化半反應（橘=還原劑、綠=電子、黃=H+、青=H2O） -->
       <div class="col-card">
         <div class="col-title">
           <span>三、氧化半反應寫法</span>
@@ -691,7 +667,7 @@
             <text x="86" y="25" class="svg-chem">→</text>
             <text x="114" y="25" class="svg-chem">Fe³⁺</text>
             <text x="156" y="25" class="svg-chem">＋</text>
-            <text x="180" y="25" class="svg-chem" style="fill:var(--chalk-cyan);">1e⁻</text>
+            <text x="180" y="25" class="svg-chem" style="fill:var(--chalk-green);">1e⁻</text>
             <text x="52" y="39" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">+2</text>
             <text x="128" y="39" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">+3</text>
 
@@ -703,22 +679,22 @@
             <text x="98" y="73" class="svg-chem">→</text>
             <text x="124" y="73" class="svg-chem" style="font-size:12px;">2CO₂</text>
             <text x="166" y="73" class="svg-chem">＋</text>
-            <text x="188" y="73" class="svg-chem" style="fill:var(--chalk-cyan); font-size:12px;">2e⁻</text>
+            <text x="188" y="73" class="svg-chem" style="fill:var(--chalk-green); font-size:12px;">2e⁻</text>
             <text x="58" y="88" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">+3 × 2</text>
             <text x="142" y="88" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">+4 × 2</text>
-            <text x="266" y="73" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-green); font-size:9px;">氧數剛好平衡</text>
+            <text x="266" y="73" text-anchor="middle" class="svg-text-sub" style="font-size:9px;">氧數剛好平衡</text>
 
             <line x1="8" y1="98" x2="322" y2="98" stroke="var(--card-border)" stroke-dasharray="3 3" />
 
             <!-- 3. S2O3 2- 雙路徑 -->
-            <text x="10" y="114" class="svg-text-sub" style="fill:var(--chalk-cyan); font-weight:800;">③ 硫代硫酸根（S₂O₃²⁻）兩條常考路徑：</text>
+            <text x="10" y="114" class="svg-text-sub" style="fill:var(--chalk-orange); font-weight:800;">③ 硫代硫酸根（S₂O₃²⁻）兩條常考路徑：</text>
 
             <!-- 路徑 A -->
             <text x="20" y="136" class="svg-chem" style="fill:var(--chalk-orange); font-size:11.5px;">S₂O₃²⁻</text>
             <text x="72" y="136" class="svg-chem" style="font-size:11.5px;">→</text>
-            <text x="90" y="136" class="svg-chem" style="fill:var(--chalk-cyan); font-size:11.5px;">½ S₄O₆²⁻</text>
+            <text x="90" y="136" class="svg-chem" style="font-size:11.5px;">½ S₄O₆²⁻</text>
             <text x="160" y="136" class="svg-chem" style="font-size:11.5px;">＋</text>
-            <text x="180" y="136" class="svg-chem" style="fill:var(--chalk-yellow); font-size:11.5px;">1e⁻</text>
+            <text x="180" y="136" class="svg-chem" style="fill:var(--chalk-green); font-size:11.5px;">1e⁻</text>
             <text x="262" y="136" text-anchor="middle" class="svg-text-sub" style="font-size:8.8px;">(S: +2→+2.5)</text>
 
             <!-- 路徑 B -->
@@ -729,7 +705,7 @@
             <text x="118" y="168" class="svg-chem" style="font-size:11px;">→</text>
             <text x="134" y="168" class="svg-chem" style="font-size:11px;">2SO₄²⁻</text>
             <text x="184" y="168" class="svg-chem" style="font-size:11px;">＋</text>
-            <text x="200" y="168" class="svg-chem" style="fill:var(--chalk-yellow); font-size:11px;">8e⁻</text>
+            <text x="200" y="168" class="svg-chem" style="fill:var(--chalk-green); font-size:11px;">8e⁻</text>
             <text x="226" y="168" class="svg-chem" style="font-size:11px;">＋</text>
             <rect x="240" y="154" width="44" height="19" rx="4" fill="rgba(253, 224, 71, 0.16)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
             <text x="262" y="167" text-anchor="middle" class="svg-chem" style="fill:var(--chalk-yellow); font-size:10.5px;">10H⁺</text>
@@ -741,7 +717,7 @@
           <div class="diagram-caption">圖 3：S₂O₃²⁻ → 2SO₄²⁻ 每莫耳大失 8e⁻，需在左邊補 5H₂O！</div>
         </div>
 
-        <div class="reaction-box" style="border-left: 3px solid var(--chalk-green); font-size:0.74rem; line-height:1.58;">
+        <div class="reaction-box" style="border-left: 3px solid var(--chalk-yellow); font-size:0.74rem; line-height:1.58;">
           <b>※ 平衡半反應式補氧口訣：</b><br>
           • <b>氧多</b>的那側 → 補 <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">H⁺</span> 來脫氧<br>
           • <b>氧少</b>的那側 → 補 <span class="cloze" style="color:var(--chalk-cyan); font-weight:bold;">H₂O</span> 來補足氧
@@ -759,44 +735,38 @@
           <span style="font-size:0.72rem; opacity:0.85;">氧化數 → 決定係數</span>
         </div>
 
-        <!-- 內嵌 SVG 4：三題實戰平衡流程 -->
+        <!-- 內嵌 SVG 4：三題實戰平衡流程（綠=還原劑倍率、亮紫=氧化劑倍率、黃=H+、青=H2O） -->
         <div class="diagram-slot">
           <svg viewBox="0 0 330 226" role="img" aria-label="三題氧化還原方程式利用氧化數升降決定係數之完整配平示意圖">
-            <defs>
-              <marker id="arr-b-cyn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--chalk-cyan)" />
-              </marker>
-            </defs>
-
             <!-- 題 1 -->
-            <text x="10" y="22" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">①</text>
-            <text x="30" y="23" class="svg-chem" style="font-size:12px;"><tspan fill="var(--chalk-yellow)">1</tspan> I₂ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> Fe²⁺ → <tspan fill="var(--chalk-yellow)">2</tspan> Fe³⁺ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> I⁻</text>
-            <text x="30" y="38" class="svg-text-sub" style="font-size:9px; fill:var(--chalk-orange);">(Fe²⁺ → Fe³⁺ + e⁻) × 2</text>
-            <text x="180" y="38" class="svg-text-sub" style="font-size:9px; fill:var(--chalk-pink);">(I₂ + 2e⁻ → 2I⁻) × 1</text>
+            <text x="8" y="22" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">①</text>
+            <text x="26" y="23" class="svg-chem" style="font-size:11.5px;"><tspan fill="var(--chalk-yellow)">1</tspan> I₂ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> Fe²⁺ → <tspan fill="var(--chalk-yellow)">2</tspan> Fe³⁺ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> I⁻</text>
+            <text x="26" y="38" class="svg-text-sub" style="font-size:9px; fill:var(--chalk-orange);">(Fe²⁺ → Fe³⁺ + e⁻) × 2</text>
+            <text x="178" y="38" class="svg-text-sub" style="font-size:9px; fill:var(--chalk-pink);">(I₂ + 2e⁻ → 2I⁻) × 1</text>
 
             <line x1="8" y1="48" x2="322" y2="48" stroke="var(--card-border)" stroke-dasharray="3 3" />
 
             <!-- 題 2 -->
-            <text x="10" y="70" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">②</text>
-            <text x="30" y="71" class="svg-chem" style="font-size:12px;"><tspan fill="var(--chalk-yellow)">1</tspan> I₂ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> S₂O₃²⁻ → <tspan fill="var(--chalk-yellow)">1</tspan> S₄O₆²⁻ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> I⁻</text>
+            <text x="8" y="70" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">②</text>
+            <text x="24" y="71" class="svg-chem" style="font-size:10.2px;"><tspan fill="var(--chalk-purple)">1</tspan> I₂ ＋ <tspan fill="var(--chalk-green)">2</tspan> S₂O₃²⁻ → <tspan fill="var(--chalk-green)">2</tspan>(½×S₄O₆²⁻) ＋ <tspan fill="var(--chalk-purple)">1</tspan>(2×I⁻)</text>
             <!-- S 連線 -->
-            <path d="M 105 77 L 105 89 L 190 89 L 190 77" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
-            <text x="148" y="87" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 1e⁻ × 2</text>
+            <path d="M 96 77 L 96 89 L 195 89 L 195 77" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
+            <text x="146" y="87" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 1e⁻ × <tspan fill="var(--chalk-green)">2</tspan></text>
             <!-- I 連線 -->
-            <path d="M 46 77 L 46 103 L 245 103 L 245 77" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
-            <text x="148" y="101" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 2e⁻ × 1</text>
+            <path d="M 38 77 L 38 103 L 285 103 L 285 77" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
+            <text x="162" y="101" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 2e⁻ × <tspan fill="var(--chalk-purple)">1</tspan></text>
 
             <line x1="8" y1="112" x2="322" y2="112" stroke="var(--card-border)" stroke-dasharray="3 3" />
 
             <!-- 題 3 -->
-            <text x="10" y="134" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">③</text>
-            <text x="28" y="135" class="svg-chem" style="font-size:11.5px;"><tspan fill="var(--chalk-yellow)">8</tspan> MnO₄⁻ ＋ <tspan fill="var(--chalk-yellow)">5</tspan> S₂O₃²⁻ → <tspan fill="var(--chalk-yellow)">10</tspan> SO₄²⁻ ＋ <tspan fill="var(--chalk-yellow)">8</tspan> Mn²⁺</text>
+            <text x="8" y="134" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">③</text>
+            <text x="24" y="135" class="svg-chem" style="font-size:10.4px;"><tspan fill="var(--chalk-purple)">8</tspan> MnO₄⁻ ＋ <tspan fill="var(--chalk-green)">5</tspan> S₂O₃²⁻ → <tspan fill="var(--chalk-green)">5</tspan>(2×SO₄²⁻) ＋ <tspan fill="var(--chalk-purple)">8</tspan> Mn²⁺</text>
             <!-- S 連線 -->
-            <path d="M 122 141 L 122 153 L 202 153 L 202 141" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
-            <text x="162" y="151" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 8e⁻ × 5 ＝ 40e⁻</text>
+            <path d="M 118 141 L 118 153 L 205 153 L 205 141" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
+            <text x="162" y="151" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 8e⁻ × <tspan fill="var(--chalk-green)">5</tspan> ＝ 40e⁻</text>
             <!-- Mn 連線 -->
-            <path d="M 55 141 L 55 168 L 266 168 L 266 141" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
-            <text x="162" y="166" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 5e⁻ × 8 ＝ 40e⁻</text>
+            <path d="M 48 141 L 48 168 L 282 168 L 282 141" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
+            <text x="165" y="166" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 5e⁻ × <tspan fill="var(--chalk-purple)">8</tspan> ＝ 40e⁻</text>
 
             <!-- 完整方程式框 -->
             <rect x="10" y="178" width="310" height="40" rx="6" fill="rgba(253, 224, 71, 0.12)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
@@ -841,22 +811,22 @@
             <div class="nowrap-fit-line">• <b>Cr₂O₇²⁻ → 2Cr³⁺</b>：(+6 → +3) × <b>2</b> ＝ 得 <b style="color:var(--chalk-pink);">6e⁻</b>（常誤寫 3e⁻！）</div>
             <div class="nowrap-fit-line">• <b>C₂O₄²⁻ → 2CO₂</b>：(+3 → +4) × <b>2</b> ＝ 失 <b style="color:var(--chalk-orange);">2e⁻</b>（常誤寫 1e⁻！）</div>
             <div class="nowrap-fit-line">• <b>S₂O₃²⁻ → 2SO₄²⁻</b>：(+2 → +6) × <b>2</b> ＝ 失 <b style="color:var(--chalk-orange);">8e⁻</b>（常誤寫 4e⁻！）</div>
-            <div class="nowrap-fit-line">• <b>2S₂O₃²⁻ → S₄O₆²⁻</b>：每 1 個 S₂O₃²⁻ 失 <b style="color:var(--chalk-cyan);">1e⁻</b>（2 個共失 2e⁻）</div>
+            <div class="nowrap-fit-line">• <b>2S₂O₃²⁻ → S₄O₆²⁻</b>：每 1 個 S₂O₃²⁻ 失 <b style="color:var(--chalk-orange);">1e⁻</b>（2 個共失 2e⁻）</div>
           </div>
         </div>
 
         <!-- 區塊 B -->
         <div style="background: var(--ext-inner-box); border: 1px solid var(--card-border); border-radius: 8px; padding: 11px; font-size: 0.84rem; display:flex; flex-direction:column; gap:6px;">
-          <div style="font-weight:800; color:var(--chalk-cyan); font-size:0.88rem;">
+          <div style="font-weight:800; color:var(--chalk-purple); font-size:0.88rem;">
             📌 B. 如果題目改成「鹼性環境（OH⁻）」怎麼補？
           </div>
           <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
-            不用另外背一套規則！照樣先用「酸性環境」配平，最後一步<b>兩邊同加等量 OH⁻</b> 把 H⁺ 中和成 H₂O 即可：
+            不用另外背一套規則！照樣先用「酸性環境」配平，最後一步<b>兩邊同加等量 <span style="color:var(--chalk-purple);">OH⁻</span></b> 把 <span style="color:var(--chalk-yellow);">H⁺</span> 中和成 <span style="color:var(--chalk-cyan);">H₂O</span> 即可：
           </p>
           <div class="reaction-box" style="padding:6px; font-size:0.74rem; line-height:1.6; margin-top:auto;">
-            • <b>Step 1（先酸平）</b>：氧多側補 <b>H⁺</b>，氧少側補 <b>H₂O</b>。<br>
-            • <b>Step 2（中和 H⁺）</b>：有幾個 H⁺，兩側就同加幾個 <b>OH⁻</b>（H⁺＋OH⁻ → H₂O）。<br>
-            • <b>Step 3（消去多餘水）</b>：將左右兩側重複的 H₂O 約掉，完成！
+            • <b>Step 1（先酸平）</b>：氧多側補 <b style="color:var(--chalk-yellow);">H⁺</b>，氧少側補 <b style="color:var(--chalk-cyan);">H₂O</b>。<br>
+            • <b>Step 2（中和 H⁺）</b>：有幾個 <b style="color:var(--chalk-yellow);">H⁺</b>，兩側就同加幾個 <b style="color:var(--chalk-purple);">OH⁻</b>（<span style="color:var(--chalk-yellow);">H⁺</span>＋<span style="color:var(--chalk-purple);">OH⁻</span> → <span style="color:var(--chalk-cyan);">H₂O</span>）。<br>
+            • <b>Step 3（消去多餘水）</b>：將左右兩側重複的 <b style="color:var(--chalk-cyan);">H₂O</b> 約掉，完成！
           </div>
         </div>
 
@@ -866,7 +836,7 @@
             📌 C. 配平完怎麼 3 秒驗算？看「電荷守恆」！
           </div>
           <p style="font-size:0.78rem; color:var(--text-sub); line-height:1.52;">
-            以板書最後一題 <b>8MnO₄⁻ ＋ 5S₂O₃²⁻ ＋ 14H⁺ → 10SO₄²⁻ ＋ 8Mn²⁺ ＋ 7H₂O</b> 為例：
+            以板書最後一題 <b>8MnO₄⁻ ＋ 5S₂O₃²⁻ ＋ <span style="color:var(--chalk-yellow);">14H⁺</span> → 10SO₄²⁻ ＋ 8Mn²⁺ ＋ <span style="color:var(--chalk-cyan);">7H₂O</span></b> 為例：
           </p>
           <table class="mini-table" style="margin-top:auto;">
             <thead>
@@ -924,7 +894,7 @@
         <div class="reaction-box" style="padding:7px 8px; font-size:0.76rem; line-height:1.65;">
           <b>Step 1（標價數、平主角）</b>：找出氧化數改變的氧化劑與還原劑，先讓主角原子左右個數相等。<br>
           <b>Step 2（算得失、定係數）</b>：算出各自的總得失電子數，取<span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">最小公倍數</span>交叉決定主角係數。<br>
-          <b>Step 3（數氧數、補 H⁺／H₂O）</b>：比較左右總氧原子數——<span class="cloze" style="color:var(--chalk-pink); font-weight:bold;">氧多側補 H⁺、氧少側補 H₂O</span>（每差 1 個 O，補 2H⁺ 與 1H₂O）。<br>
+          <b>Step 3（數氧數、補 H⁺／H₂O）</b>：比較左右總氧原子數——氧多側補 <span class="cloze" style="color:var(--chalk-yellow); font-weight:bold;">H⁺</span>、氧少側補 <span class="cloze" style="color:var(--chalk-cyan); font-weight:bold;">H₂O</span>（每差 1 個 O，補 <span style="color:var(--chalk-yellow);">2H⁺</span> 與 <span style="color:var(--chalk-cyan);">1H₂O</span>）。<br>
           <b>Step 4（查電荷、定勝負）</b>：最後核對左右兩側<b>總電荷是否相等</b>，只要電荷平，保證 100% 全對！
         </div>
       </div>
@@ -1001,12 +971,12 @@
         options: [
           "A. I₂ → I⁻",
           "B. Fe³⁺ → Fe²⁺",
-          "C. Cu²⁺ → Cu",
+          "C. H₂O₂ → H₂O",
           "D. MnO₄⁻ → Mn²⁺",
           "E. Cl₂ → Cl⁻"
         ],
         answer: 3,
-        explanation: "【展氏新解解析】：<br>• <b>MnO₄⁻</b>（以及 Cr₂O₇²⁻）在還原為 Mn²⁺（或 Cr³⁺）時，必須將原本鍵結的氧原子脫去形成 H₂O，因此需要酸性（H⁺）環境；其餘選項皆不含氧。故選 D。"
+        explanation: "【展氏新解解析】：<br>• <b>MnO₄⁻</b>（以及 Cr₂O₇²⁻）在還原為 Mn²⁺（或 Cr³⁺）時，必須將原本鍵結的氧原子脫去形成 H₂O，因此需要酸性（H⁺）環境。<br>• H₂O₂ → H₂O 雖在酸性下會消耗 H⁺（H₂O₂ ＋ 2H⁺ ＋ 2e⁻ → 2H₂O），但在中性或鹼性下也可直接反應生成 OH⁻（H₂O₂ ＋ 2e⁻ → 2OH⁻），並非如 MnO₄⁻ 般因脫氧而必須依賴酸性環境。故選 D。"
       },
       {
         id: 3,
