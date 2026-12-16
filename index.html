@@ -735,9 +735,9 @@
           <span style="font-size:0.72rem; opacity:0.85;">氧化數 → 決定係數</span>
         </div>
 
-        <!-- 內嵌 SVG 4：三題實戰平衡流程（綠=還原劑倍率、亮紫=氧化劑倍率、黃=H+、青=H2O） -->
+        <!-- 內嵌 SVG 4：三題實戰平衡流程（綠=還原劑倍率、亮紫=氧化劑倍率、黃=H+、青=H2O，連線精準對齊物種） -->
         <div class="diagram-slot">
-          <svg viewBox="0 0 330 226" role="img" aria-label="三題氧化還原方程式利用氧化數升降決定係數之完整配平示意圖">
+          <svg viewBox="0 0 330 230" role="img" aria-label="三題氧化還原方程式利用氧化數升降決定係數之完整配平示意圖">
             <!-- 題 1 -->
             <text x="8" y="22" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">①</text>
             <text x="26" y="23" class="svg-chem" style="font-size:11.5px;"><tspan fill="var(--chalk-yellow)">1</tspan> I₂ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> Fe²⁺ → <tspan fill="var(--chalk-yellow)">2</tspan> Fe³⁺ ＋ <tspan fill="var(--chalk-yellow)">2</tspan> I⁻</text>
@@ -746,32 +746,60 @@
 
             <line x1="8" y1="48" x2="322" y2="48" stroke="var(--card-border)" stroke-dasharray="3 3" />
 
-            <!-- 題 2 -->
+            <!-- 題 2（各物種獨立置中對齊連線端點） -->
             <text x="8" y="70" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">②</text>
-            <text x="24" y="71" class="svg-chem" style="font-size:10.2px;"><tspan fill="var(--chalk-purple)">1</tspan> I₂ ＋ <tspan fill="var(--chalk-green)">2</tspan> S₂O₃²⁻ → <tspan fill="var(--chalk-green)">2</tspan>(½×S₄O₆²⁻) ＋ <tspan fill="var(--chalk-purple)">1</tspan>(2×I⁻)</text>
-            <!-- S 連線 -->
-            <path d="M 96 77 L 96 89 L 195 89 L 195 77" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
-            <text x="146" y="87" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 1e⁻ × <tspan fill="var(--chalk-green)">2</tspan></text>
-            <!-- I 連線 -->
-            <path d="M 38 77 L 38 103 L 285 103 L 285 77" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
-            <text x="162" y="101" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 2e⁻ × <tspan fill="var(--chalk-purple)">1</tspan></text>
+            <text x="27" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px; fill:var(--chalk-purple);">1</text>
+            <text x="41" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">I₂</text>
+            <text x="57" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">＋</text>
+            <text x="72" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px; fill:var(--chalk-green);">2</text>
+            <text x="100" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">S₂O₃²⁻</text>
+            <text x="131" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">→</text>
+            <text x="155" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;"><tspan fill="var(--chalk-green)">2</tspan>(½×</text>
+            <text x="190" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">S₄O₆²⁻</text>
+            <text x="214" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">)</text>
+            <text x="227" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">＋</text>
+            <text x="240" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px; fill:var(--chalk-purple);">1</text>
+            <text x="256" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">(2×</text>
+            <text x="275" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">I⁻</text>
+            <text x="287" y="70" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">)</text>
 
-            <line x1="8" y1="112" x2="322" y2="112" stroke="var(--card-border)" stroke-dasharray="3 3" />
+            <!-- S 連線：精準對齊 S2O3^2- (100) ↔ S4O6^2- (190) -->
+            <path d="M 100 75 L 100 90 L 190 90 L 190 75" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
+            <text x="145" y="87" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 1e⁻ × <tspan fill="var(--chalk-green)">2</tspan></text>
 
-            <!-- 題 3 -->
+            <!-- I 連線：精準對齊 I2 (41) ↔ I- (275) -->
+            <path d="M 41 75 L 41 106 L 275 106 L 275 75" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
+            <text x="158" y="103" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 2e⁻ × <tspan fill="var(--chalk-purple)">1</tspan></text>
+
+            <line x1="8" y1="114" x2="322" y2="114" stroke="var(--card-border)" stroke-dasharray="3 3" />
+
+            <!-- 題 3（各物種獨立置中對齊連線端點） -->
             <text x="8" y="134" class="svg-text" style="fill:var(--chalk-yellow); font-size:11px;">③</text>
-            <text x="24" y="135" class="svg-chem" style="font-size:10.4px;"><tspan fill="var(--chalk-purple)">8</tspan> MnO₄⁻ ＋ <tspan fill="var(--chalk-green)">5</tspan> S₂O₃²⁻ → <tspan fill="var(--chalk-green)">5</tspan>(2×SO₄²⁻) ＋ <tspan fill="var(--chalk-purple)">8</tspan> Mn²⁺</text>
-            <!-- S 連線 -->
-            <path d="M 118 141 L 118 153 L 205 153 L 205 141" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
-            <text x="162" y="151" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 8e⁻ × <tspan fill="var(--chalk-green)">5</tspan> ＝ 40e⁻</text>
-            <!-- Mn 連線 -->
-            <path d="M 48 141 L 48 168 L 282 168 L 282 141" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
-            <text x="165" y="166" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 5e⁻ × <tspan fill="var(--chalk-purple)">8</tspan> ＝ 40e⁻</text>
+            <text x="27" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px; fill:var(--chalk-purple);">8</text>
+            <text x="52" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">MnO₄⁻</text>
+            <text x="78" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">＋</text>
+            <text x="93" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px; fill:var(--chalk-green);">5</text>
+            <text x="121" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">S₂O₃²⁻</text>
+            <text x="151" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">→</text>
+            <text x="175" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;"><tspan fill="var(--chalk-green)">5</tspan>(2×</text>
+            <text x="208" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">SO₄²⁻</text>
+            <text x="228" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">)</text>
+            <text x="242" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">＋</text>
+            <text x="257" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px; fill:var(--chalk-purple);">8</text>
+            <text x="279" y="134" text-anchor="middle" class="svg-chem" style="font-size:10.5px;">Mn²⁺</text>
+
+            <!-- S 連線：精準對齊 S2O3^2- (121) ↔ SO4^2- (208) -->
+            <path d="M 121 139 L 121 154 L 208 154 L 208 139" fill="none" stroke="var(--chalk-orange)" stroke-width="1.3" />
+            <text x="164.5" y="151" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-orange); font-size:8.5px; font-weight:800;">失 8e⁻ × <tspan fill="var(--chalk-green)">5</tspan> ＝ 40e⁻</text>
+
+            <!-- Mn 連線：精準對齊 MnO4- (52) ↔ Mn2+ (279) -->
+            <path d="M 52 139 L 52 170 L 279 170 L 279 139" fill="none" stroke="var(--chalk-pink)" stroke-width="1.3" />
+            <text x="165.5" y="167" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-pink); font-size:8.5px; font-weight:800;">得 5e⁻ × <tspan fill="var(--chalk-purple)">8</tspan> ＝ 40e⁻</text>
 
             <!-- 完整方程式框 -->
-            <rect x="10" y="178" width="310" height="40" rx="6" fill="rgba(253, 224, 71, 0.12)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
-            <text x="165" y="193" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:9px; font-weight:800;">補齊 H⁺ 與 H₂O 後之完整方程式（左 47 O、右 40 O → 差 7 O）：</text>
-            <text x="165" y="210" text-anchor="middle" class="svg-chem" style="font-size:10.3px;">8MnO₄⁻＋5S₂O₃²⁻＋<tspan fill="var(--chalk-yellow)">14H⁺</tspan> → 10SO₄²⁻＋8Mn²⁺＋<tspan fill="var(--chalk-cyan)">7H₂O</tspan></text>
+            <rect x="10" y="180" width="310" height="40" rx="6" fill="rgba(253, 224, 71, 0.12)" stroke="var(--chalk-yellow)" stroke-width="1.2" />
+            <text x="165" y="195" text-anchor="middle" class="svg-text-sub" style="fill:var(--chalk-yellow); font-size:9px; font-weight:800;">補齊 H⁺ 與 H₂O 後之完整方程式（左 47 O、右 40 O → 差 7 O）：</text>
+            <text x="165" y="212" text-anchor="middle" class="svg-chem" style="font-size:10.3px;">8MnO₄⁻＋5S₂O₃²⁻＋<tspan fill="var(--chalk-yellow)">14H⁺</tspan> → 10SO₄²⁻＋8Mn²⁺＋<tspan fill="var(--chalk-cyan)">7H₂O</tspan></text>
           </svg>
           <div class="diagram-caption">圖 4：先用「得失電子最小公倍數」定主角係數，最後再補 H⁺ 與 H₂O！</div>
         </div>
@@ -972,11 +1000,11 @@
           "A. I₂ → I⁻",
           "B. Fe³⁺ → Fe²⁺",
           "C. H₂O₂ → H₂O",
-          "D. MnO₄⁻ → Mn²⁺",
+          "D. MnO₄⁻ → MnO₄²⁻",
           "E. Cl₂ → Cl⁻"
         ],
-        answer: 3,
-        explanation: "【展氏新解解析】：<br>• <b>MnO₄⁻</b>（以及 Cr₂O₇²⁻）在還原為 Mn²⁺（或 Cr³⁺）時，必須將原本鍵結的氧原子脫去形成 H₂O，因此需要酸性（H⁺）環境。<br>• H₂O₂ → H₂O 雖在酸性下會消耗 H⁺（H₂O₂ ＋ 2H⁺ ＋ 2e⁻ → 2H₂O），但在中性或鹼性下也可直接反應生成 OH⁻（H₂O₂ ＋ 2e⁻ → 2OH⁻），並非如 MnO₄⁻ 般因脫氧而必須依賴酸性環境。故選 D。"
+        answer: 2,
+        explanation: "【展氏新解解析】：<br>• <b>H₂O₂ → H₂O</b>（H₂O₂ ＋ 2H⁺ ＋ 2e⁻ → 2H₂O）在還原過程中需要將多餘的氧原子脫去形成 H₂O，因此必須提供酸性（H⁺）環境，且 pH 愈低氧化力愈強。<br>• <b>MnO₄⁻ → MnO₄²⁻</b>（MnO₄⁻ ＋ e⁻ → MnO₄²⁻）反應前後皆保留 4 個氧原子，無須脫氧，因此不需額外補充 H⁺；其餘 A、B、E 選項皆不含氧。故選 C。"
       },
       {
         id: 3,
